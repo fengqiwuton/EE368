@@ -1,0 +1,10 @@
+<launch>
+  <arg name="robot_name" default="my_gen3_lite"/>
+
+  <node pkg="paint_3d"
+        type="jacobian_test.py"
+        name="jacobian_test"
+        output="screen">
+    <param name="robot_name" value="$(arg robot_name)"/>
+  </node>
+</launch>

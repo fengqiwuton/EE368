@@ -1,0 +1,12 @@
+<launch>
+  <arg name="robot_name" default="my_gen3_lite"/>
+  <arg name="start_delay_seconds" default="0"/>
+
+  <node name="pick_and_place_moveit_node"
+        pkg="paint_3d"
+        type="pick_and_place_moveit.py"
+        output="screen"
+        launch-prefix="bash -c 'sleep $(arg start_delay_seconds); $0 $@' ">
+    <param name="robot_name" value="$(arg robot_name)"/>
+  </node>
+</launch>

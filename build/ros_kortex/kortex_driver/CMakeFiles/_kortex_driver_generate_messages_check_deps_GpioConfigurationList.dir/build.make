@@ -54,7 +54,7 @@ CMAKE_BINARY_DIR = /home/huang/catkin_ws/build
 include ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioConfigurationList.dir/progress.make
 
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioConfigurationList:
-	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/msg/generated/base/GpioConfigurationList.msg kortex_driver/Base_GpioConfiguration:kortex_driver/GpioPinConfiguration
+	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/msg/generated/base/GpioConfigurationList.msg kortex_driver/GpioPinConfiguration:kortex_driver/Base_GpioConfiguration
 
 _kortex_driver_generate_messages_check_deps_GpioConfigurationList: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioConfigurationList
 _kortex_driver_generate_messages_check_deps_GpioConfigurationList: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioConfigurationList.dir/build.make

@@ -93,7 +93,7 @@ def main():
     example = ExampleInitializeGazeboRobot()
     success = example.is_init_success
     if success:
-      success &=(example.home_the_robot() or False)
+      success &= example.home_the_robot()
 
   except Exception as e:
     print (e)

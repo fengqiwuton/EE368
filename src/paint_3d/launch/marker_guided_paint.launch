@@ -1,0 +1,12 @@
+<launch>
+  <arg name="robot_name" default="my_gen3_lite"/>
+  <arg name="start_delay_seconds" default="0"/>
+
+  <node name="marker_guided_paint"
+        pkg="paint_3d"
+        type="marker_guided_paint.py"
+        output="screen"
+        launch-prefix="bash -c 'sleep $(arg start_delay_seconds); $0 $@' ">
+    <param name="robot_name" value="$(arg robot_name)"/>
+  </node>
+</launch>

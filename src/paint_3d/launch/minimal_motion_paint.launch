@@ -1,0 +1,22 @@
+<launch>
+  <arg name="robot_name" default="my_gen3_lite"/>
+  <arg name="delta_z" default="-0.01"/>
+  <arg name="go_home_first" default="false"/>
+  <arg name="dry_run" default="false"/>
+  <arg name="execution_mode" default="controller"/>
+
+  <param name="/rosconsole/config_file" value="$(find paint_3d)/config/rosconsole.config"/>
+
+  <node pkg="paint_3d"
+        type="minimal_motion_paint.py"
+        name="minimal_motion_paint"
+        output="screen"
+        cwd="node">
+    <param name="delta_z" value="$(arg delta_z)"/>
+    <param name="go_home_first" value="$(arg go_home_first)"/>
+    <param name="dry_run" value="$(arg dry_run)"/>
+    <param name="robot_name" value="$(arg robot_name)"/>
+    <param name="execution_mode" value="$(arg execution_mode)"/>
+    <remap from="joint_states" to="/$(arg robot_name)/joint_states"/>
+  </node>
+</launch>

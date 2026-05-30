@@ -54,7 +54,7 @@ CMAKE_BINARY_DIR = /home/huang/catkin_ws/build
 include ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/progress.make
 
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration:
-	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/srv/generated/base/GetControllerConfiguration.srv kortex_driver/ControllerConfiguration:kortex_driver/MappingHandle:kortex_driver/ControllerHandle
+	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/srv/generated/base/GetControllerConfiguration.srv kortex_driver/ControllerHandle:kortex_driver/MappingHandle:kortex_driver/ControllerConfiguration
 
 _kortex_driver_generate_messages_check_deps_GetControllerConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration
 _kortex_driver_generate_messages_check_deps_GetControllerConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/build.make

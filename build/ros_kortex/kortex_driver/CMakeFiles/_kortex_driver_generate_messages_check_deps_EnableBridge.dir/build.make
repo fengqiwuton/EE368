@@ -54,7 +54,7 @@ CMAKE_BINARY_DIR = /home/huang/catkin_ws/build
 include ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_EnableBridge.dir/progress.make
 
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_EnableBridge:
-	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/srv/generated/base/EnableBridge.srv kortex_driver/BridgeResult:kortex_driver/BridgeConfig:kortex_driver/BridgePortConfig:kortex_driver/BridgeIdentifier
+	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/srv/generated/base/EnableBridge.srv kortex_driver/BridgeIdentifier:kortex_driver/BridgeConfig:kortex_driver/BridgePortConfig:kortex_driver/BridgeResult
 
 _kortex_driver_generate_messages_check_deps_EnableBridge: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_EnableBridge
 _kortex_driver_generate_messages_check_deps_EnableBridge: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_EnableBridge.dir/build.make

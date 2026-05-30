@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>paint_3d</name>
+  <version>0.1.0</version>
+  <description>Kinova Gen3 Lite 3D painting, ArUco perception, calibration, and motion experiments.</description>
+
+  <maintainer email="todo@example.com">Paint 3D Maintainer</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>actionlib</depend>
+  <depend>actionlib_msgs</depend>
+  <depend>control_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>geometry_msgs</depend>
+  <depend>kortex_driver</depend>
+  <depend>moveit_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>roscpp</depend>
+  <depend>rospy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>trajectory_msgs</depend>
+
+  <exec_depend>moveit_commander</exec_depend>
+  <exec_depend>realsense2_camera</exec_depend>
+
+  <export/>
+</package>

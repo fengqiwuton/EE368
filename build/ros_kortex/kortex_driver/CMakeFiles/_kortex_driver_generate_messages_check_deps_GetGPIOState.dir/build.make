@@ -54,7 +54,7 @@ CMAKE_BINARY_DIR = /home/huang/catkin_ws/build
 include ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetGPIOState.dir/progress.make
 
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetGPIOState:
-	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/srv/generated/interconnect_config/GetGPIOState.srv kortex_driver/GPIOIdentification:kortex_driver/GPIOState
+	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/srv/generated/interconnect_config/GetGPIOState.srv kortex_driver/GPIOState:kortex_driver/GPIOIdentification
 
 _kortex_driver_generate_messages_check_deps_GetGPIOState: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetGPIOState
 _kortex_driver_generate_messages_check_deps_GetGPIOState: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetGPIOState.dir/build.make

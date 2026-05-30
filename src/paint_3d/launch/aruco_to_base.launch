@@ -1,0 +1,14 @@
+<launch>
+  <include file="$(find realsense2_camera)/launch/rs_camera.launch">
+    <arg name="align_depth" value="false"/>
+    <arg name="enable_pointcloud" value="false"/>
+    <arg name="color_width" value="640"/>
+    <arg name="color_height" value="480"/>
+    <arg name="color_fps" value="30"/>
+  </include>
+
+  <node name="aruco_to_base_detector"
+        pkg="paint_3d"
+        type="aruco_to_base_detector.py"
+        output="screen"/>
+</launch>

@@ -1,0 +1,18 @@
+<launch>
+  <arg name="robot_ns" default="my_gen3_lite"/>
+  <arg name="follow_joint_trajectory_action"
+       default="/$(arg robot_ns)/gen3_lite_joint_trajectory_controller/follow_joint_trajectory"/>
+  <arg name="dry_run" default="false"/>
+  <arg name="execution_mode" default="moveit"/>
+
+  <node pkg="paint_3d"
+        type="fixed_surface_paint.py"
+        name="fixed_surface_paint"
+        respawn="false"
+        output="screen">
+    <param name="robot_name" value="$(arg robot_ns)"/>
+    <param name="follow_joint_trajectory_action" value="$(arg follow_joint_trajectory_action)"/>
+    <param name="dry_run" value="$(arg dry_run)"/>
+    <param name="execution_mode" value="$(arg execution_mode)"/>
+  </node>
+</launch>

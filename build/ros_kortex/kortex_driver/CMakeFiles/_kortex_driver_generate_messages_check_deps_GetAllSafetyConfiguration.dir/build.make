@@ -54,7 +54,7 @@ CMAKE_BINARY_DIR = /home/huang/catkin_ws/build
 include ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllSafetyConfiguration.dir/progress.make
 
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllSafetyConfiguration:
-	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/srv/generated/device_config/GetAllSafetyConfiguration.srv kortex_driver/Empty:kortex_driver/SafetyHandle:kortex_driver/SafetyEnable:kortex_driver/SafetyConfigurationList:kortex_driver/SafetyConfiguration
+	cd /home/huang/catkin_ws/build/ros_kortex/kortex_driver && ../../catkin_generated/env_cached.sh /usr/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py kortex_driver /home/huang/catkin_ws/src/ros_kortex/kortex_driver/srv/generated/device_config/GetAllSafetyConfiguration.srv kortex_driver/SafetyHandle:kortex_driver/SafetyEnable:kortex_driver/SafetyConfiguration:kortex_driver/Empty:kortex_driver/SafetyConfigurationList
 
 _kortex_driver_generate_messages_check_deps_GetAllSafetyConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllSafetyConfiguration
 _kortex_driver_generate_messages_check_deps_GetAllSafetyConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllSafetyConfiguration.dir/build.make

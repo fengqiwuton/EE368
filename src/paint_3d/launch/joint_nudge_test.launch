@@ -1,0 +1,18 @@
+<launch>
+  <arg name="robot_name" default="my_gen3_lite"/>
+  <arg name="joint_index" default="0"/>
+  <arg name="delta" default="0.02"/>
+  <arg name="duration" default="4.0"/>
+  <arg name="dry_run" default="true"/>
+
+  <node pkg="paint_3d"
+        type="joint_nudge_test.py"
+        name="joint_nudge_test"
+        output="screen">
+    <param name="robot_name" value="$(arg robot_name)"/>
+    <param name="joint_index" value="$(arg joint_index)"/>
+    <param name="delta" value="$(arg delta)"/>
+    <param name="duration" value="$(arg duration)"/>
+    <param name="dry_run" value="$(arg dry_run)"/>
+  </node>
+</launch>

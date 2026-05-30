@@ -1,0 +1,94 @@
+<launch>
+  <arg name="robot_name" default="my_gen3_lite"/>
+  <arg name="csv_file"/>
+  <arg name="draw_face" default="top"/>
+  <arg name="surface_source" default="aruco_face"/>
+  <arg name="contact_calibration" default="true"/>
+  <arg name="tool_tip_length" default="0.0"/>
+  <arg name="tool_axis_in_ee" default="[0.0, 0.0, 1.0]"/>
+  <arg name="orientation_mode" default="normal_only"/>
+  <arg name="pen_axis_sign" default="-1.0"/>
+  <arg name="enable_orientation_servo" default="true"/>
+  <arg name="safe_approach_clearance" default="0.08"/>
+  <arg name="turning_forbidden_scale" default="0.8"/>
+  <arg name="probe_u" default="0.0"/>
+  <arg name="probe_v" default="0.0"/>
+  <arg name="probe_start_clearance" default="0.03"/>
+  <arg name="use_moveit_to_probe_start" default="false"/>
+  <arg name="require_contact_for_pen_down" default="true"/>
+  <arg name="draw_contact_threshold" default="2.5"/>
+  <arg name="normal_arrival_tolerance" default="0.002"/>
+  <arg name="lock_contact_during_draw" default="true"/>
+  <arg name="contact_reacquire_speed" default="0.003"/>
+  <arg name="contact_loss_threshold" default="1.2"/>
+  <arg name="target_force" default="3.0"/>
+  <arg name="max_z_offset" default="0.002"/>
+  <arg name="min_z_offset" default="-0.004"/>
+  <arg name="kp_up" default="0.0005"/>
+  <arg name="kd_up" default="0.00005"/>
+  <arg name="kp_down" default="0.0004"/>
+  <arg name="kd_down" default="0.0001"/>
+  <arg name="max_estimated_fz" default="12.0"/>
+  <arg name="fz_filter_alpha" default="0.15"/>
+  <arg name="safe_motion_timeout" default="30.0"/>
+  <arg name="safe_motion_speed" default="0.06"/>
+  <arg name="safe_motion_tolerance" default="0.015"/>
+  <arg name="use_moveit_gross_planning" default="true"/>
+  <arg name="allow_velocity_fallback" default="false"/>
+  <arg name="add_object_collision" default="true"/>
+  <arg name="gross_position_only" default="true"/>
+  <arg name="align_after_gross_move" default="true"/>
+  <arg name="gross_keep_current_orientation" default="true"/>
+  <arg name="handeye_matrix_file" default="$(find paint_3d)/config/handeye_matrix.npy"/>
+
+  <node pkg="paint_3d"
+        type="auto_contact_draw.py"
+        name="auto_contact_draw"
+        output="screen">
+    <param name="robot_name" value="$(arg robot_name)"/>
+    <param name="csv_file" value="$(arg csv_file)"/>
+    <param name="draw_face" value="$(arg draw_face)"/>
+    <param name="surface_source" value="$(arg surface_source)"/>
+    <param name="contact_calibration" value="$(arg contact_calibration)"/>
+    <param name="tool_tip_length" value="$(arg tool_tip_length)"/>
+    <rosparam param="tool_axis_in_ee" subst_value="true">$(arg tool_axis_in_ee)</rosparam>
+    <param name="orientation_mode" value="$(arg orientation_mode)"/>
+    <param name="pen_axis_sign" value="$(arg pen_axis_sign)"/>
+    <param name="enable_orientation_servo" value="$(arg enable_orientation_servo)"/>
+    <param name="safe_approach_clearance" value="$(arg safe_approach_clearance)"/>
+    <param name="turning_forbidden_scale" value="$(arg turning_forbidden_scale)"/>
+    <param name="probe_u" value="$(arg probe_u)"/>
+    <param name="probe_v" value="$(arg probe_v)"/>
+    <param name="probe_start_clearance" value="$(arg probe_start_clearance)"/>
+    <param name="use_moveit_to_probe_start" value="$(arg use_moveit_to_probe_start)"/>
+    <param name="require_contact_for_pen_down" value="$(arg require_contact_for_pen_down)"/>
+    <param name="draw_contact_threshold" value="$(arg draw_contact_threshold)"/>
+    <param name="normal_arrival_tolerance" value="$(arg normal_arrival_tolerance)"/>
+    <param name="lock_contact_during_draw" value="$(arg lock_contact_during_draw)"/>
+    <param name="contact_reacquire_speed" value="$(arg contact_reacquire_speed)"/>
+    <param name="contact_loss_threshold" value="$(arg contact_loss_threshold)"/>
+    <param name="target_force" value="$(arg target_force)"/>
+    <param name="max_z_offset" value="$(arg max_z_offset)"/>
+    <param name="min_z_offset" value="$(arg min_z_offset)"/>
+    <param name="kp_up" value="$(arg kp_up)"/>
+    <param name="kd_up" value="$(arg kd_up)"/>
+    <param name="kp_down" value="$(arg kp_down)"/>
+    <param name="kd_down" value="$(arg kd_down)"/>
+    <param name="max_estimated_fz" value="$(arg max_estimated_fz)"/>
+    <param name="fz_filter_alpha" value="$(arg fz_filter_alpha)"/>
+    <param name="safe_motion_timeout" value="$(arg safe_motion_timeout)"/>
+    <param name="safe_motion_speed" value="$(arg safe_motion_speed)"/>
+    <param name="safe_motion_tolerance" value="$(arg safe_motion_tolerance)"/>
+    <param name="use_moveit_gross_planning" value="$(arg use_moveit_gross_planning)"/>
+    <param name="allow_velocity_fallback" value="$(arg allow_velocity_fallback)"/>
+    <param name="add_object_collision" value="$(arg add_object_collision)"/>
+    <param name="gross_position_only" value="$(arg gross_position_only)"/>
+    <param name="align_after_gross_move" value="$(arg align_after_gross_move)"/>
+    <param name="gross_keep_current_orientation" value="$(arg gross_keep_current_orientation)"/>
+    <param name="robot_description" value="robot_description"/>
+    <param name="move_group_ns" value=""/>
+    <rosparam param="object_dimensions">[0.10, 0.08, 0.06]</rosparam>
+    <rosparam param="object_offset_xyz">[0.0, 0.0, 0.0]</rosparam>
+    <param name="handeye_matrix_file" value="$(arg handeye_matrix_file)"/>
+  </node>
+</launch>

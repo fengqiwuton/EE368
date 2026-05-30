@@ -2,7 +2,7 @@ joint_state_controller:
   type: joint_state_controller/JointStateController
   publish_rate: 50
 controller_list:
-  - name: "$(arg prefix)gen3_lite_joint_trajectory_controller"
+  - name: "/my_gen3_lite/gen3_lite_joint_trajectory_controller"
     action_ns: follow_joint_trajectory
     default: True
     type: FollowJointTrajectory
@@ -14,7 +14,7 @@ controller_list:
       - $(arg prefix)joint_5
       - $(arg prefix)joint_6
 
-  - name: "$(arg prefix)gen3_lite_2f_gripper_controller"
+  - name: "/my_gen3_lite/gen3_lite_2f_gripper_controller"
     action_ns: gripper_cmd
     default: True
     type: GripperCommand

@@ -1,0 +1,44 @@
+<launch>
+  <arg name="robot_name" default="my_gen3_lite"/>
+  <arg name="dry_run" default="true"/>
+  <arg name="use_marker" default="true"/>
+  <arg name="go_home_first" default="false"/>
+  <arg name="pattern_width" default="0.04"/>
+  <arg name="pattern_height" default="0.04"/>
+  <arg name="pattern_step" default="0.02"/>
+  <arg name="min_plan_fraction" default="0.2"/>
+  <arg name="move_to_start_first" default="true"/>
+  <arg name="execution_mode" default="controller"/>
+
+  <node name="projected_surface_paint"
+        pkg="paint_3d"
+        type="projected_surface_paint.py"
+        output="screen">
+    <param name="robot_name" value="$(arg robot_name)"/>
+    <param name="dry_run" value="$(arg dry_run)"/>
+    <param name="use_marker" value="$(arg use_marker)"/>
+    <param name="go_home_first" value="$(arg go_home_first)"/>
+    <param name="execution_mode" value="$(arg execution_mode)"/>
+
+    <!-- Cuboid dimensions in the object/marker frame: x, y, z meters. -->
+    <rosparam param="object_dimensions">[0.10, 0.08, 0.06]</rosparam>
+    <rosparam param="object_offset_xyz">[0.0, 0.0, 0.03]</rosparam>
+
+    <!-- 2D drawing pattern before projection. -->
+    <param name="pattern" value="raster"/>
+    <param name="pattern_width" value="$(arg pattern_width)"/>
+    <param name="pattern_height" value="$(arg pattern_height)"/>
+    <param name="pattern_step" value="$(arg pattern_step)"/>
+
+    <!-- Orthographic projection ray in the object frame. Use nonzero x/y to paint side faces. -->
+    <rosparam param="projection_direction">[0.0, 0.0, -1.0]</rosparam>
+    <param name="tool_offset" value="0.003"/>
+    <param name="min_plan_fraction" value="$(arg min_plan_fraction)"/>
+    <param name="use_surface_normals" value="false"/>
+    <param name="move_to_start_first" value="$(arg move_to_start_first)"/>
+    <param name="require_start_pose" value="true"/>
+    <param name="use_current_pose_as_object" value="true"/>
+    <rosparam param="tool_orientation_xyzw">[0.0, 1.0, 0.0, 0.0]</rosparam>
+    <param name="handeye_matrix_file" value="handeye_matrix.npy"/>
+  </node>
+</launch>

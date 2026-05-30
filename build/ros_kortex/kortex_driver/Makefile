@@ -1113,21 +1113,6 @@ _kortex_driver_generate_messages_check_deps_GetGravityVector/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_GetGravityVector/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlConfig_Unsubscribe.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlConfig_Unsubscribe.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlConfig_Unsubscribe.dir/rule
@@ -2088,34 +2073,49 @@ _kortex_driver_generate_messages_check_deps_GetMeasuredJointAngles/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_GetMeasuredJointAngles/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ActuatorFeedback: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/rule
+_kortex_driver_generate_messages_check_deps_GetControllerState: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_ActuatorFeedback
+.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerState
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ActuatorFeedback/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ActuatorFeedback/fast
+_kortex_driver_generate_messages_check_deps_GetControllerState/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerState/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/rule
+_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier
+.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier/fast
+_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Base_OnNotificationControlModeTopic.dir/rule:
@@ -2251,6 +2251,51 @@ _kortex_driver_generate_messages_check_deps_SequenceTasksPair: ros_kortex/kortex
 _kortex_driver_generate_messages_check_deps_SequenceTasksPair/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTasksPair.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTasksPair.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_SequenceTasksPair/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/rule
+
+# Convenience name for target.
+kortex_driver_genlisp: ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/rule
+
+.PHONY : kortex_driver_genlisp
+
+# fast build rule for target.
+kortex_driver_genlisp/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/build.make ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/build
+.PHONY : kortex_driver_genlisp/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_GetControllerConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerConfiguration
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_GetControllerConfiguration/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerConfiguration/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_NavigationDirection: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_NavigationDirection
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_NavigationDirection/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_NavigationDirection/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerElementEventType.dir/rule:
@@ -2611,21 +2656,6 @@ _kortex_driver_generate_messages_check_deps_Orientation: ros_kortex/kortex_drive
 _kortex_driver_generate_messages_check_deps_Orientation/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Orientation.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Orientation.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_Orientation/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_SafetyInformation: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_SafetyInformation
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_SafetyInformation/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_SafetyInformation/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NetworkType.dir/rule:
@@ -3588,81 +3618,6 @@ _kortex_driver_generate_messages_check_deps_ControllerNotificationList/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_ControllerNotificationList/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetIPv4Configuration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetIPv4Configuration
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetIPv4Configuration/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetIPv4Configuration/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_SequenceList: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_SequenceList
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_SequenceList/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_SequenceList/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ControllerNotification: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_ControllerNotification
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ControllerNotification/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ControllerNotification/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-object_recognition_msgs_generate_messages_eus: ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/rule
-
-.PHONY : object_recognition_msgs_generate_messages_eus
-
-# fast build rule for target.
-object_recognition_msgs_generate_messages_eus/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/build.make ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/build
-.PHONY : object_recognition_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NetworkEvent.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NetworkEvent.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NetworkEvent.dir/rule
@@ -3918,79 +3873,124 @@ _kortex_driver_generate_messages_check_deps_ControlConfig_JointSpeeds/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_ControlConfig_JointSpeeds/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_VectorDriveParameters: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/rule
+_kortex_driver_generate_messages_check_deps_ControllerBehavior: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_VectorDriveParameters
+.PHONY : _kortex_driver_generate_messages_check_deps_ControllerBehavior
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_VectorDriveParameters/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_VectorDriveParameters/fast
+_kortex_driver_generate_messages_check_deps_ControllerBehavior/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ControllerBehavior/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/rule
 
 # Convenience name for target.
-controller_manager_msgs_generate_messages_py: ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/rule
+_kortex_driver_generate_messages_check_deps_GetIPv4Configuration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/rule
 
-.PHONY : controller_manager_msgs_generate_messages_py
+.PHONY : _kortex_driver_generate_messages_check_deps_GetIPv4Configuration
 
 # fast build rule for target.
-controller_manager_msgs_generate_messages_py/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/build.make ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/build
-.PHONY : controller_manager_msgs_generate_messages_py/fast
+_kortex_driver_generate_messages_check_deps_GetIPv4Configuration/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetIPv4Configuration.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetIPv4Configuration/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_TorqueCalibration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/rule
+_kortex_driver_generate_messages_check_deps_SequenceList: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_TorqueCalibration
+.PHONY : _kortex_driver_generate_messages_check_deps_SequenceList
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_TorqueCalibration/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_TorqueCalibration/fast
+_kortex_driver_generate_messages_check_deps_SequenceList/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceList.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_SequenceList/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/rule
+_kortex_driver_generate_messages_check_deps_ControllerNotification: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_UARTDeviceIdentification
+.PHONY : _kortex_driver_generate_messages_check_deps_ControllerNotification
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_UARTDeviceIdentification/fast
+_kortex_driver_generate_messages_check_deps_ControllerNotification/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerNotification.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ControllerNotification/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_Query: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/rule
+_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_Query
+.PHONY : _kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_Query/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_Query/fast
+_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+object_recognition_msgs_generate_messages_eus: ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/rule
+
+.PHONY : object_recognition_msgs_generate_messages_eus
+
+# fast build rule for target.
+object_recognition_msgs_generate_messages_eus/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/build.make ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_eus.dir/build
+.PHONY : object_recognition_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_cpp: ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/rule
+
+.PHONY : visualization_msgs_generate_messages_cpp
+
+# fast build rule for target.
+visualization_msgs_generate_messages_cpp/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/build.make ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/build
+.PHONY : visualization_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ResetTwistAngularSoftLimit.dir/rule:
@@ -4036,51 +4036,6 @@ _kortex_driver_generate_messages_check_deps_StepResponse: ros_kortex/kortex_driv
 _kortex_driver_generate_messages_check_deps_StepResponse/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StepResponse.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StepResponse.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_StepResponse/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_PlayAdvancedSequence
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_PlayAdvancedSequence/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_RampResponse: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_RampResponse
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_RampResponse/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_RampResponse/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_WrenchLimitation: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_WrenchLimitation
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_WrenchLimitation/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_WrenchLimitation/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_DeleteMapping.dir/rule:
@@ -4263,36 +4218,6 @@ _kortex_driver_generate_messages_check_deps_SetApiOptions/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_SetApiOptions/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_Timeout: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_Timeout
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_Timeout/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_Timeout/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_Point: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_Point
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_Point/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_Point/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlLoopSelection.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlLoopSelection.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlLoopSelection.dir/rule
@@ -4351,66 +4276,6 @@ _kortex_driver_generate_messages_check_deps_FirmwareVersion: ros_kortex/kortex_d
 _kortex_driver_generate_messages_check_deps_FirmwareVersion/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_FirmwareVersion.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_FirmwareVersion.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_FirmwareVersion/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_NotificationHandle: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_NotificationHandle
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_NotificationHandle/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_NotificationHandle/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/rule
-
-# Convenience name for target.
-moveit_ros_manipulation_gencfg: ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/rule
-
-.PHONY : moveit_ros_manipulation_gencfg
-
-# fast build rule for target.
-moveit_ros_manipulation_gencfg/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/build.make ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/build
-.PHONY : moveit_ros_manipulation_gencfg/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/rule
-
-# Convenience name for target.
-moveit_ros_planning_gencfg: ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/rule
-
-.PHONY : moveit_ros_planning_gencfg
-
-# fast build rule for target.
-moveit_ros_planning_gencfg/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/build.make ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/build
-.PHONY : moveit_ros_planning_gencfg/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_FullIPv4Configuration.dir/rule:
@@ -4638,19 +4503,94 @@ _kortex_driver_generate_messages_check_deps_BaseCyclic_CustomData/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_BaseCyclic_CustomData/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ControllerBehavior: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/rule
+moveit_ros_manipulation_gencfg: ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_ControllerBehavior
+.PHONY : moveit_ros_manipulation_gencfg
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ControllerBehavior/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerBehavior.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ControllerBehavior/fast
+moveit_ros_manipulation_gencfg/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/build.make ros_kortex/kortex_driver/CMakeFiles/moveit_ros_manipulation_gencfg.dir/build
+.PHONY : moveit_ros_manipulation_gencfg/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_NotificationHandle: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_NotificationHandle
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_NotificationHandle/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NotificationHandle.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_NotificationHandle/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_BridgePortConfig: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_BridgePortConfig
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_BridgePortConfig/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_BridgePortConfig/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_SafetyInformation: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_SafetyInformation
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_SafetyInformation/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SafetyInformation.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_SafetyInformation/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_nodejs: ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/rule
+
+.PHONY : visualization_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+visualization_msgs_generate_messages_nodejs/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/build.make ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/build
+.PHONY : visualization_msgs_generate_messages_nodejs/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/shape_msgs_generate_messages_lisp.dir/rule:
@@ -5253,19 +5193,139 @@ _kortex_driver_generate_messages_check_deps_Base_ControlMode/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_Base_ControlMode/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_BridgePortConfig: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/rule
+_kortex_driver_generate_messages_check_deps_ConstrainedPosition: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_BridgePortConfig
+.PHONY : _kortex_driver_generate_messages_check_deps_ConstrainedPosition
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_BridgePortConfig/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgePortConfig.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_BridgePortConfig/fast
+_kortex_driver_generate_messages_check_deps_ConstrainedPosition/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ConstrainedPosition/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_CalibrationResult: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_CalibrationResult
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_CalibrationResult/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_CalibrationResult/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_GetConfiguredWifi: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_GetConfiguredWifi
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_GetConfiguredWifi/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetConfiguredWifi/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_StatusFlags: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_StatusFlags
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_StatusFlags/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_StatusFlags/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_ControlModeNotificationList: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_ControlModeNotificationList
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_ControlModeNotificationList/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ControlModeNotificationList/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_ControllerConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_ControllerConfiguration
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_ControllerConfiguration/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ControllerConfiguration/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+controller_manager_msgs_generate_messages_py: ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/rule
+
+.PHONY : controller_manager_msgs_generate_messages_py
+
+# fast build rule for target.
+controller_manager_msgs_generate_messages_py/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/build.make ros_kortex/kortex_driver/CMakeFiles/controller_manager_msgs_generate_messages_py.dir/build
+.PHONY : controller_manager_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_VectorDriveParameters: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_VectorDriveParameters
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_VectorDriveParameters/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_VectorDriveParameters.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_VectorDriveParameters/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_JointTrajectoryConstraintType.dir/rule:
@@ -5433,21 +5493,6 @@ _kortex_driver_generate_messages_check_deps_ConnectWifi/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_ConnectWifi/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_AxisPosition.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_AxisPosition.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_AxisPosition.dir/rule
@@ -5463,94 +5508,64 @@ _kortex_driver_generate_messages_check_deps_AxisPosition/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_AxisPosition/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/rule
 
 # Convenience name for target.
-moveit_msgs_generate_messages_py: ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/rule
+_kortex_driver_generate_messages_check_deps_Query: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/rule
 
-.PHONY : moveit_msgs_generate_messages_py
+.PHONY : _kortex_driver_generate_messages_check_deps_Query
 
 # fast build rule for target.
-moveit_msgs_generate_messages_py/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/build.make ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/build
-.PHONY : moveit_msgs_generate_messages_py/fast
+_kortex_driver_generate_messages_check_deps_Query/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Query.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_Query/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_py.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_py.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ServoingModeNotification: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/rule
+visualization_msgs_generate_messages_py: ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_py.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_ServoingModeNotification
+.PHONY : visualization_msgs_generate_messages_py
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ServoingModeNotification/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ServoingModeNotification/fast
+visualization_msgs_generate_messages_py/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_py.dir/build.make ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_py.dir/build
+.PHONY : visualization_msgs_generate_messages_py/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/rule
 
 # Convenience name for target.
-object_recognition_msgs_generate_messages_lisp: ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/rule
+_kortex_driver_generate_messages_check_deps_TorqueCalibration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/rule
 
-.PHONY : object_recognition_msgs_generate_messages_lisp
+.PHONY : _kortex_driver_generate_messages_check_deps_TorqueCalibration
 
 # fast build rule for target.
-object_recognition_msgs_generate_messages_lisp/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/build.make ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/build
-.PHONY : object_recognition_msgs_generate_messages_lisp/fast
+_kortex_driver_generate_messages_check_deps_TorqueCalibration/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TorqueCalibration.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_TorqueCalibration/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_Finger: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/rule
+_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_Finger
+.PHONY : _kortex_driver_generate_messages_check_deps_UARTDeviceIdentification
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_Finger/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_Finger/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetAvailableWifi: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetAvailableWifi
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetAvailableWifi/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetAvailableWifi/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_UserProfile: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_UserProfile
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_UserProfile/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_UserProfile/fast
+_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UARTDeviceIdentification.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_UARTDeviceIdentification/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfileList.dir/rule:
@@ -5566,6 +5581,81 @@ _kortex_driver_generate_messages_check_deps_UserProfileList: ros_kortex/kortex_d
 _kortex_driver_generate_messages_check_deps_UserProfileList/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfileList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfileList.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_UserProfileList/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_lisp: ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/rule
+
+.PHONY : visualization_msgs_generate_messages_lisp
+
+# fast build rule for target.
+visualization_msgs_generate_messages_lisp/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/build.make ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/build
+.PHONY : visualization_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_SendTwistCommand: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_SendTwistCommand
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_SendTwistCommand/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_SendTwistCommand/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_GravityVector: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_GravityVector
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_GravityVector/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GravityVector/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ProtectionZoneEvent.dir/rule:
@@ -5686,6 +5776,51 @@ _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotificationList:
 _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotificationList/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotificationList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConfigurationChangeNotificationList.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotificationList/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_eus.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_eus.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_eus: ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_eus.dir/rule
+
+.PHONY : visualization_msgs_generate_messages_eus
+
+# fast build rule for target.
+visualization_msgs_generate_messages_eus/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_eus.dir/build.make ros_kortex/kortex_driver/CMakeFiles/visualization_msgs_generate_messages_eus.dir/build
+.PHONY : visualization_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_WristType: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_WristType
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_WristType/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_WristType/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_GetTorqueOffset: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_GetTorqueOffset
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_GetTorqueOffset/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetTorqueOffset/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Unit.dir/rule:
@@ -5821,6 +5956,96 @@ _kortex_driver_generate_messages_check_deps_Waypoint: ros_kortex/kortex_driver/C
 _kortex_driver_generate_messages_check_deps_Waypoint/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Waypoint.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Waypoint.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_Waypoint/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+moveit_msgs_generate_messages_py: ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/rule
+
+.PHONY : moveit_msgs_generate_messages_py
+
+# fast build rule for target.
+moveit_msgs_generate_messages_py/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/build.make ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_py.dir/build
+.PHONY : moveit_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_ServoingModeNotification: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_ServoingModeNotification
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_ServoingModeNotification/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ServoingModeNotification.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ServoingModeNotification/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+object_recognition_msgs_generate_messages_lisp: ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/rule
+
+.PHONY : object_recognition_msgs_generate_messages_lisp
+
+# fast build rule for target.
+object_recognition_msgs_generate_messages_lisp/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/build.make ros_kortex/kortex_driver/CMakeFiles/object_recognition_msgs_generate_messages_lisp.dir/build
+.PHONY : object_recognition_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_Finger: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_Finger
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_Finger/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Finger.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_Finger/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_GetAvailableWifi: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_GetAvailableWifi
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_GetAvailableWifi/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetAvailableWifi.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GetAvailableWifi/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_UserProfile: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_UserProfile
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_UserProfile/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_UserProfile.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_UserProfile/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_AdvancedSequenceHandle.dir/rule:
@@ -6168,6 +6393,81 @@ _kortex_driver_generate_messages_check_deps_WifiConfiguration/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_WifiConfiguration/fast
 
 # Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/rule
+
+# Convenience name for target.
+moveit_ros_planning_gencfg: ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/rule
+
+.PHONY : moveit_ros_planning_gencfg
+
+# fast build rule for target.
+moveit_ros_planning_gencfg/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/build.make ros_kortex/kortex_driver/CMakeFiles/moveit_ros_planning_gencfg.dir/build
+.PHONY : moveit_ros_planning_gencfg/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/rule
+
+# Convenience name for target.
+_run_tests_kortex_driver: ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/rule
+
+.PHONY : _run_tests_kortex_driver
+
+# fast build rule for target.
+_run_tests_kortex_driver/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/build
+.PHONY : _run_tests_kortex_driver/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_GpioEvent: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_GpioEvent
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_GpioEvent/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_GpioEvent/fast
+
+# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ProtectionZoneInformation.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ProtectionZoneInformation.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ProtectionZoneInformation.dir/rule
@@ -6226,6 +6526,51 @@ octomap_msgs_generate_messages_lisp: ros_kortex/kortex_driver/CMakeFiles/octomap
 octomap_msgs_generate_messages_lisp/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/octomap_msgs_generate_messages_lisp.dir/build.make ros_kortex/kortex_driver/CMakeFiles/octomap_msgs_generate_messages_lisp.dir/build
 .PHONY : octomap_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_PlayAdvancedSequence
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_PlayAdvancedSequence.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_PlayAdvancedSequence/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_RampResponse: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_RampResponse
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_RampResponse/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_RampResponse.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_RampResponse/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_WrenchLimitation: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_WrenchLimitation
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_WrenchLimitation/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WrenchLimitation.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_WrenchLimitation/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_CustomData.dir/rule:
@@ -6363,66 +6708,6 @@ _kortex_driver_generate_messages_check_deps_BridgeConfig/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_BridgeConfig/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_SendTwistCommand: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_SendTwistCommand
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_SendTwistCommand/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SendTwistCommand.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_SendTwistCommand/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GravityVector: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GravityVector
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GravityVector/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GravityVector.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GravityVector/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlConfigurationEvent.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlConfigurationEvent.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlConfigurationEvent.dir/rule
@@ -6466,51 +6751,6 @@ _kortex_driver_generate_messages_check_deps_ActionList: ros_kortex/kortex_driver
 _kortex_driver_generate_messages_check_deps_ActionList/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActionList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActionList.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_ActionList/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ControlModeNotificationList: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_ControlModeNotificationList
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ControlModeNotificationList/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlModeNotificationList.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ControlModeNotificationList/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ConstrainedPosition: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_ConstrainedPosition
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ConstrainedPosition/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPosition.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ConstrainedPosition/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_CalibrationResult: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_CalibrationResult
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_CalibrationResult/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CalibrationResult.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_CalibrationResult/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/kortex_arm_driver.dir/rule:
@@ -6631,6 +6871,36 @@ _kortex_driver_generate_messages_check_deps_InterconnectCyclic_Feedback_tool_fee
 _kortex_driver_generate_messages_check_deps_InterconnectCyclic_Feedback_tool_feedback/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_InterconnectCyclic_Feedback_tool_feedback.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_InterconnectCyclic_Feedback_tool_feedback.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_InterconnectCyclic_Feedback_tool_feedback/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_BridgeList: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_BridgeList
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_BridgeList/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_BridgeList/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTwistHardLimitation.dir/rule:
@@ -6948,51 +7218,6 @@ _kortex_driver_generate_messages_check_deps_EthernetDevice/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_EthernetDevice/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GpioEvent: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GpioEvent
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GpioEvent/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GpioEvent.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GpioEvent/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/rule
-
-# Convenience name for target.
-_run_tests_kortex_driver: ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/rule
-
-.PHONY : _run_tests_kortex_driver
-
-# fast build rule for target.
-_run_tests_kortex_driver/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_run_tests_kortex_driver.dir/build
-.PHONY : _run_tests_kortex_driver/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPose.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPose.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ConstrainedPose.dir/rule
@@ -7188,36 +7413,6 @@ _kortex_driver_generate_messages_check_deps_EthernetConfiguration/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_EthernetConfiguration/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_BridgeList: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_BridgeList
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_BridgeList/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BridgeList.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_BridgeList/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlLoopParameters.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlLoopParameters.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControlLoopParameters.dir/rule
@@ -7306,21 +7501,6 @@ _kortex_driver_generate_messages_check_deps_CartesianWaypoint: ros_kortex/kortex
 _kortex_driver_generate_messages_check_deps_CartesianWaypoint/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CartesianWaypoint.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_CartesianWaypoint.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_CartesianWaypoint/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/moveit_msgs_generate_messages_eus.dir/rule:
@@ -7563,34 +7743,64 @@ _kortex_driver_generate_messages_check_deps_ConstrainedOrientation/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_ConstrainedOrientation/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_ControllerConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/rule
+_kortex_driver_generate_messages_check_deps_Point: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_ControllerConfiguration
+.PHONY : _kortex_driver_generate_messages_check_deps_Point
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_ControllerConfiguration/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ControllerConfiguration.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_ControllerConfiguration/fast
+_kortex_driver_generate_messages_check_deps_Point/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Point.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_Point/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/rule
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/rule
 
 # Convenience name for target.
-_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/rule
+_kortex_driver_generate_messages_check_deps_Timeout: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/rule
 
-.PHONY : _kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier
+.PHONY : _kortex_driver_generate_messages_check_deps_Timeout
 
 # fast build rule for target.
-_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier/fast
+_kortex_driver_generate_messages_check_deps_Timeout/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_Timeout.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_Timeout/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier/fast
+
+# Convenience name for target.
+ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/rule:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/rule
+.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/rule
+
+# Convenience name for target.
+_kortex_driver_generate_messages_check_deps_ActuatorFeedback: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/rule
+
+.PHONY : _kortex_driver_generate_messages_check_deps_ActuatorFeedback
+
+# fast build rule for target.
+_kortex_driver_generate_messages_check_deps_ActuatorFeedback/fast:
+	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_ActuatorFeedback.dir/build
+.PHONY : _kortex_driver_generate_messages_check_deps_ActuatorFeedback/fast
 
 # Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorType.dir/rule:
@@ -10113,36 +10323,6 @@ _kortex_driver_generate_messages_check_deps_ProductConfigurationEndEffectorType/
 .PHONY : _kortex_driver_generate_messages_check_deps_ProductConfigurationEndEffectorType/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_WristType: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_WristType
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_WristType/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_WristType.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_WristType/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetTorqueOffset: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetTorqueOffset
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetTorqueOffset/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetTorqueOffset.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetTorqueOffset/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BitRate.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BitRate.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_BitRate.dir/rule
@@ -10863,36 +11043,6 @@ _kortex_driver_generate_messages_check_deps_CreateMap/fast:
 .PHONY : _kortex_driver_generate_messages_check_deps_CreateMap/fast
 
 # Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_StatusFlags: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_StatusFlags
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_StatusFlags/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_StatusFlags.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_StatusFlags/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetConfiguredWifi: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetConfiguredWifi
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetConfiguredWifi/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConfiguredWifi.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetConfiguredWifi/fast
-
-# Convenience name for target.
 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorReport.dir/rule:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorReport.dir/rule
 .PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_TrajectoryErrorReport.dir/rule
@@ -11311,81 +11461,6 @@ _kortex_driver_generate_messages_check_deps_GetBridgeConfig: ros_kortex/kortex_d
 _kortex_driver_generate_messages_check_deps_GetBridgeConfig/fast:
 	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetBridgeConfig.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetBridgeConfig.dir/build
 .PHONY : _kortex_driver_generate_messages_check_deps_GetBridgeConfig/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/rule
-
-# Convenience name for target.
-kortex_driver_genlisp: ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/rule
-
-.PHONY : kortex_driver_genlisp
-
-# fast build rule for target.
-kortex_driver_genlisp/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/build.make ros_kortex/kortex_driver/CMakeFiles/kortex_driver_genlisp.dir/build
-.PHONY : kortex_driver_genlisp/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_NavigationDirection: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_NavigationDirection
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_NavigationDirection/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_NavigationDirection.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_NavigationDirection/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetControllerConfiguration: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerConfiguration
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetControllerConfiguration/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerConfiguration.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerConfiguration/fast
-
-# Convenience name for target.
-ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/rule:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f CMakeFiles/Makefile2 ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/rule
-.PHONY : ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/rule
-
-# Convenience name for target.
-_kortex_driver_generate_messages_check_deps_GetControllerState: ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/rule
-
-.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerState
-
-# fast build rule for target.
-_kortex_driver_generate_messages_check_deps_GetControllerState/fast:
-	cd /home/huang/catkin_ws/build && $(MAKE) -f ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/build.make ros_kortex/kortex_driver/CMakeFiles/_kortex_driver_generate_messages_check_deps_GetControllerState.dir/build
-.PHONY : _kortex_driver_generate_messages_check_deps_GetControllerState/fast
 
 src/generated/robot/actuatorconfig_proto_converter.o: src/generated/robot/actuatorconfig_proto_converter.cpp.o
 
@@ -12836,7 +12911,6 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_GetKinematicHardLimits"
 	@echo "... _kortex_driver_generate_messages_check_deps_GetSerialNumber"
 	@echo "... _kortex_driver_generate_messages_check_deps_GetGravityVector"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits"
 	@echo "... _kortex_driver_generate_messages_check_deps_ControlConfig_Unsubscribe"
 	@echo "... _kortex_driver_generate_messages_check_deps_ValidateWaypointList"
 	@echo "... _kortex_driver_generate_messages_check_deps_UpdateSequence"
@@ -12902,8 +12976,9 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_GetServoingMode"
 	@echo "... _kortex_driver_generate_messages_check_deps_GetOperatingMode"
 	@echo "... _kortex_driver_generate_messages_check_deps_GetMeasuredJointAngles"
-	@echo "... _kortex_driver_generate_messages_check_deps_ActuatorFeedback"
-	@echo "... _kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetControllerState"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation"
 	@echo "... _kortex_driver_generate_messages_check_deps_Base_OnNotificationControlModeTopic"
 	@echo "... _kortex_driver_generate_messages_check_deps_WifiEncryptionType"
 	@echo "... _kortex_driver_generate_messages_check_deps_Servoing"
@@ -12913,6 +12988,9 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_ControllerInputType"
 	@echo "... _kortex_driver_generate_messages_check_deps_GetProductConfiguration"
 	@echo "... _kortex_driver_generate_messages_check_deps_SequenceTasksPair"
+	@echo "... kortex_driver_genlisp"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetControllerConfiguration"
+	@echo "... _kortex_driver_generate_messages_check_deps_NavigationDirection"
 	@echo "... _kortex_driver_generate_messages_check_deps_ControllerElementEventType"
 	@echo "... _kortex_driver_generate_messages_check_deps_SequenceTaskHandle"
 	@echo "... _kortex_driver_generate_messages_check_deps_RunMode"
@@ -12937,7 +13015,6 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_PasswordChange"
 	@echo "... _kortex_driver_generate_messages_check_deps_SignalQuality"
 	@echo "... _kortex_driver_generate_messages_check_deps_Orientation"
-	@echo "... _kortex_driver_generate_messages_check_deps_SafetyInformation"
 	@echo "... _kortex_driver_generate_messages_check_deps_NetworkType"
 	@echo "... _kortex_driver_generate_messages_check_deps_NetworkHandle"
 	@echo "... _kortex_driver_generate_messages_check_deps_MappingHandle"
@@ -13002,11 +13079,6 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_ControllerNotification_state"
 	@echo "... _kortex_driver_generate_messages_check_deps_RebootRqst"
 	@echo "... _kortex_driver_generate_messages_check_deps_ControllerNotificationList"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetIPv4Configuration"
-	@echo "... _kortex_driver_generate_messages_check_deps_SequenceList"
-	@echo "... _kortex_driver_generate_messages_check_deps_ControllerNotification"
-	@echo "... _kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits"
-	@echo "... object_recognition_msgs_generate_messages_eus"
 	@echo "... _kortex_driver_generate_messages_check_deps_NetworkEvent"
 	@echo "... _kortex_driver_generate_messages_check_deps_SendTwistJoystickCommand"
 	@echo "... _kortex_driver_generate_messages_check_deps_DeviceConfig_SafetyLimitType"
@@ -13024,17 +13096,17 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_ControllerConfigurationList"
 	@echo "... _kortex_driver_generate_messages_check_deps_AxisOffsets"
 	@echo "... _kortex_driver_generate_messages_check_deps_ControlConfig_JointSpeeds"
-	@echo "... _kortex_driver_generate_messages_check_deps_VectorDriveParameters"
-	@echo "... controller_manager_msgs_generate_messages_py"
-	@echo "... _kortex_driver_generate_messages_check_deps_TorqueCalibration"
-	@echo "... _kortex_driver_generate_messages_check_deps_UARTDeviceIdentification"
-	@echo "... _kortex_driver_generate_messages_check_deps_Query"
+	@echo "... _kortex_driver_generate_messages_check_deps_ControllerBehavior"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetIPv4Configuration"
+	@echo "... _kortex_driver_generate_messages_check_deps_SequenceList"
+	@echo "... _kortex_driver_generate_messages_check_deps_ControllerNotification"
+	@echo "... _kortex_driver_generate_messages_check_deps_ResetJointAccelerationSoftLimits"
+	@echo "... object_recognition_msgs_generate_messages_eus"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetAllKinematicSoftLimits"
+	@echo "... visualization_msgs_generate_messages_cpp"
 	@echo "... _kortex_driver_generate_messages_check_deps_ResetTwistAngularSoftLimit"
 	@echo "... _kortex_driver_generate_messages_check_deps_ConstrainedJointAngle"
 	@echo "... _kortex_driver_generate_messages_check_deps_StepResponse"
-	@echo "... _kortex_driver_generate_messages_check_deps_PlayAdvancedSequence"
-	@echo "... _kortex_driver_generate_messages_check_deps_RampResponse"
-	@echo "... _kortex_driver_generate_messages_check_deps_WrenchLimitation"
 	@echo "... _kortex_driver_generate_messages_check_deps_DeleteMapping"
 	@echo "... _kortex_driver_generate_messages_check_deps_FrequencyResponse"
 	@echo "... _kortex_driver_generate_messages_check_deps_EncoderDerivativeParameters"
@@ -13047,16 +13119,10 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_ActivateMapHandle"
 	@echo "... _kortex_driver_generate_messages_check_deps_SetWifiEnableState"
 	@echo "... _kortex_driver_generate_messages_check_deps_SetApiOptions"
-	@echo "... _kortex_driver_generate_messages_check_deps_Timeout"
-	@echo "... _kortex_driver_generate_messages_check_deps_Point"
 	@echo "... _kortex_driver_generate_messages_check_deps_ControlLoopSelection"
 	@echo "... _kortex_driver_generate_messages_check_deps_CommandModeInformation"
 	@echo "... _kortex_driver_generate_messages_check_deps_SetGPIOState"
 	@echo "... _kortex_driver_generate_messages_check_deps_FirmwareVersion"
-	@echo "... _kortex_driver_generate_messages_check_deps_NotificationHandle"
-	@echo "... _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change"
-	@echo "... moveit_ros_manipulation_gencfg"
-	@echo "... moveit_ros_planning_gencfg"
 	@echo "... _kortex_driver_generate_messages_check_deps_FullIPv4Configuration"
 	@echo "... _kortex_driver_generate_messages_check_deps_Base_RotationMatrix"
 	@echo "... _kortex_driver_generate_messages_check_deps_ExecuteActionFromReference"
@@ -13072,7 +13138,12 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_I2CData"
 	@echo "... _kortex_driver_generate_messages_check_deps_Base_Stop"
 	@echo "... _kortex_driver_generate_messages_check_deps_BaseCyclic_CustomData"
-	@echo "... _kortex_driver_generate_messages_check_deps_ControllerBehavior"
+	@echo "... moveit_ros_manipulation_gencfg"
+	@echo "... _kortex_driver_generate_messages_check_deps_NotificationHandle"
+	@echo "... _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification_configuration_change"
+	@echo "... _kortex_driver_generate_messages_check_deps_BridgePortConfig"
+	@echo "... _kortex_driver_generate_messages_check_deps_SafetyInformation"
+	@echo "... visualization_msgs_generate_messages_nodejs"
 	@echo "... shape_msgs_generate_messages_lisp"
 	@echo "... _kortex_driver_generate_messages_check_deps_WristDigitalInputIdentifier"
 	@echo "... _kortex_driver_generate_messages_check_deps_MapGroupList"
@@ -13114,7 +13185,15 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_RequestedActionType"
 	@echo "... _kortex_driver_generate_messages_check_deps_DeviceConfig_CapSenseConfig"
 	@echo "... _kortex_driver_generate_messages_check_deps_Base_ControlMode"
-	@echo "... _kortex_driver_generate_messages_check_deps_BridgePortConfig"
+	@echo "... _kortex_driver_generate_messages_check_deps_ConstrainedPosition"
+	@echo "... _kortex_driver_generate_messages_check_deps_CalibrationResult"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetConfiguredWifi"
+	@echo "... _kortex_driver_generate_messages_check_deps_StatusFlags"
+	@echo "... _kortex_driver_generate_messages_check_deps_ControlModeNotificationList"
+	@echo "... _kortex_driver_generate_messages_check_deps_ControllerConfiguration"
+	@echo "... _kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier"
+	@echo "... controller_manager_msgs_generate_messages_py"
+	@echo "... _kortex_driver_generate_messages_check_deps_VectorDriveParameters"
 	@echo "... _kortex_driver_generate_messages_check_deps_JointTrajectoryConstraintType"
 	@echo "... _kortex_driver_generate_messages_check_deps_Gen3GpioPinId"
 	@echo "... _kortex_driver_generate_messages_check_deps_Base_Position"
@@ -13126,15 +13205,17 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_MapGroupHandle"
 	@echo "... _kortex_driver_generate_messages_check_deps_RFConfiguration"
 	@echo "... _kortex_driver_generate_messages_check_deps_ConnectWifi"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetControllerConfigurationMode"
 	@echo "... _kortex_driver_generate_messages_check_deps_AxisPosition"
-	@echo "... moveit_msgs_generate_messages_py"
-	@echo "... _kortex_driver_generate_messages_check_deps_ServoingModeNotification"
-	@echo "... object_recognition_msgs_generate_messages_lisp"
-	@echo "... _kortex_driver_generate_messages_check_deps_Finger"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetAvailableWifi"
-	@echo "... _kortex_driver_generate_messages_check_deps_UserProfile"
+	@echo "... _kortex_driver_generate_messages_check_deps_Query"
+	@echo "... visualization_msgs_generate_messages_py"
+	@echo "... _kortex_driver_generate_messages_check_deps_TorqueCalibration"
+	@echo "... _kortex_driver_generate_messages_check_deps_UARTDeviceIdentification"
 	@echo "... _kortex_driver_generate_messages_check_deps_UserProfileList"
+	@echo "... visualization_msgs_generate_messages_lisp"
+	@echo "... _kortex_driver_generate_messages_check_deps_SendTwistCommand"
+	@echo "... _kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters"
+	@echo "... _kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode"
+	@echo "... _kortex_driver_generate_messages_check_deps_GravityVector"
 	@echo "... _kortex_driver_generate_messages_check_deps_ProtectionZoneEvent"
 	@echo "... _kortex_driver_generate_messages_check_deps_SendWrenchJoystickCommand"
 	@echo "... _kortex_driver_generate_messages_check_deps_OnNotificationUserTopic"
@@ -13143,6 +13224,9 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_Action_action_parameters"
 	@echo "... _kortex_driver_generate_messages_check_deps_StopCalibration"
 	@echo "... _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotificationList"
+	@echo "... visualization_msgs_generate_messages_eus"
+	@echo "... _kortex_driver_generate_messages_check_deps_WristType"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetTorqueOffset"
 	@echo "... _kortex_driver_generate_messages_check_deps_Unit"
 	@echo "... _kortex_driver_generate_messages_check_deps_AppendActionInformation"
 	@echo "... _kortex_driver_generate_messages_check_deps_SafetyStatus"
@@ -13152,6 +13236,12 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_ReadProtectionZone"
 	@echo "... _kortex_driver_generate_messages_check_deps_OperatingMode"
 	@echo "... _kortex_driver_generate_messages_check_deps_Waypoint"
+	@echo "... moveit_msgs_generate_messages_py"
+	@echo "... _kortex_driver_generate_messages_check_deps_ServoingModeNotification"
+	@echo "... object_recognition_msgs_generate_messages_lisp"
+	@echo "... _kortex_driver_generate_messages_check_deps_Finger"
+	@echo "... _kortex_driver_generate_messages_check_deps_GetAvailableWifi"
+	@echo "... _kortex_driver_generate_messages_check_deps_UserProfile"
 	@echo "... _kortex_driver_generate_messages_check_deps_AdvancedSequenceHandle"
 	@echo "... controller_manager_msgs_generate_messages_cpp"
 	@echo "... _kortex_driver_generate_messages_check_deps_GPIOIdentification"
@@ -13175,10 +13265,18 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_VisionEvent"
 	@echo "... _kortex_driver_generate_messages_check_deps_BridgeStatus"
 	@echo "... _kortex_driver_generate_messages_check_deps_WifiConfiguration"
+	@echo "... moveit_ros_planning_gencfg"
+	@echo "... _kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration"
+	@echo "... _run_tests_kortex_driver"
+	@echo "... _kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command"
+	@echo "... _kortex_driver_generate_messages_check_deps_GpioEvent"
 	@echo "... _kortex_driver_generate_messages_check_deps_ProtectionZoneInformation"
 	@echo "... _kortex_driver_generate_messages_check_deps_OnNotificationVisionTopic"
 	@echo "... _kortex_driver_generate_messages_check_deps_FollowCartesianTrajectoryFeedback"
 	@echo "... octomap_msgs_generate_messages_lisp"
+	@echo "... _kortex_driver_generate_messages_check_deps_PlayAdvancedSequence"
+	@echo "... _kortex_driver_generate_messages_check_deps_RampResponse"
+	@echo "... _kortex_driver_generate_messages_check_deps_WrenchLimitation"
 	@echo "... _kortex_driver_generate_messages_check_deps_ActuatorCyclic_CustomData"
 	@echo "... _kortex_driver_generate_messages_check_deps_GPIOMode"
 	@echo "... _kortex_driver_generate_messages_check_deps_I2CWriteParameter"
@@ -13188,16 +13286,9 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_ControllerElementHandle"
 	@echo "... _kortex_driver_generate_messages_check_deps_Base_Unsubscribe"
 	@echo "... _kortex_driver_generate_messages_check_deps_BridgeConfig"
-	@echo "... _kortex_driver_generate_messages_check_deps_SendTwistCommand"
-	@echo "... _kortex_driver_generate_messages_check_deps_SensorFocusAction_action_parameters"
-	@echo "... _kortex_driver_generate_messages_check_deps_TrajectoryContinuityMode"
-	@echo "... _kortex_driver_generate_messages_check_deps_GravityVector"
 	@echo "... _kortex_driver_generate_messages_check_deps_ControlConfigurationEvent"
 	@echo "... shape_msgs_generate_messages_nodejs"
 	@echo "... _kortex_driver_generate_messages_check_deps_ActionList"
-	@echo "... _kortex_driver_generate_messages_check_deps_ControlModeNotificationList"
-	@echo "... _kortex_driver_generate_messages_check_deps_ConstrainedPosition"
-	@echo "... _kortex_driver_generate_messages_check_deps_CalibrationResult"
 	@echo "... kortex_arm_driver"
 	@echo "... _kortex_driver_generate_messages_check_deps_ActionType"
 	@echo "... _kortex_driver_generate_messages_check_deps_SensorFocusAction"
@@ -13206,6 +13297,8 @@ help:
 	@echo "... moveit_msgs_generate_messages_nodejs"
 	@echo "... _kortex_driver_generate_messages_check_deps_GetFirmwareBundleVersions"
 	@echo "... _kortex_driver_generate_messages_check_deps_InterconnectCyclic_Feedback_tool_feedback"
+	@echo "... _kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode"
+	@echo "... _kortex_driver_generate_messages_check_deps_BridgeList"
 	@echo "... _kortex_driver_generate_messages_check_deps_GetTwistHardLimitation"
 	@echo "... _kortex_driver_generate_messages_check_deps_ActuatorInformation"
 	@echo "... _kortex_driver_generate_messages_check_deps_ActuatorCyclic_MessageId"
@@ -13227,9 +13320,6 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_GpioBehavior"
 	@echo "... _kortex_driver_generate_messages_check_deps_Xbox360DigitalInputIdentifier"
 	@echo "... _kortex_driver_generate_messages_check_deps_EthernetDevice"
-	@echo "... _kortex_driver_generate_messages_check_deps_GpioEvent"
-	@echo "... _run_tests_kortex_driver"
-	@echo "... _kortex_driver_generate_messages_check_deps_ActuatorCyclic_Command"
 	@echo "... _kortex_driver_generate_messages_check_deps_ConstrainedPose"
 	@echo "... _kortex_driver_generate_messages_check_deps_ChangeJointSpeeds"
 	@echo "... _kortex_driver_generate_messages_check_deps_Base_SafetyIdentifier"
@@ -13243,15 +13333,12 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_CoggingFeedforwardModeInformation"
 	@echo "... _kortex_driver_generate_messages_check_deps_CartesianTrajectoryConstraint_type"
 	@echo "... _kortex_driver_generate_messages_check_deps_EthernetConfiguration"
-	@echo "... _kortex_driver_generate_messages_check_deps_CoggingFeedforwardMode"
-	@echo "... _kortex_driver_generate_messages_check_deps_BridgeList"
 	@echo "... _kortex_driver_generate_messages_check_deps_ControlLoopParameters"
 	@echo "... _kortex_driver_generate_messages_check_deps_BridgeResult"
 	@echo "... _kortex_driver_generate_messages_check_deps_DistortionCoefficients"
 	@echo "... _kortex_driver_generate_messages_check_deps_OperatingModeNotification"
 	@echo "... _kortex_driver_generate_messages_check_deps_VisionConfig_RotationMatrix"
 	@echo "... _kortex_driver_generate_messages_check_deps_CartesianWaypoint"
-	@echo "... _kortex_driver_generate_messages_check_deps_SequenceTaskConfiguration"
 	@echo "... moveit_msgs_generate_messages_eus"
 	@echo "... _kortex_driver_generate_messages_check_deps_CommandMode"
 	@echo "... _kortex_driver_generate_messages_check_deps_ConfigurationChangeNotification"
@@ -13268,8 +13355,10 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_DeleteAction"
 	@echo "... _kortex_driver_generate_messages_check_deps_SystemTime"
 	@echo "... _kortex_driver_generate_messages_check_deps_ConstrainedOrientation"
-	@echo "... _kortex_driver_generate_messages_check_deps_ControllerConfiguration"
-	@echo "... _kortex_driver_generate_messages_check_deps_Xbox360AnalogInputIdentifier"
+	@echo "... _kortex_driver_generate_messages_check_deps_Point"
+	@echo "... _kortex_driver_generate_messages_check_deps_Timeout"
+	@echo "... _kortex_driver_generate_messages_check_deps_TrajectoryErrorIdentifier"
+	@echo "... _kortex_driver_generate_messages_check_deps_ActuatorFeedback"
 	@echo "... _kortex_driver_generate_messages_check_deps_TrajectoryErrorType"
 	@echo "... _kortex_driver_generate_messages_check_deps_TrajectoryInfo"
 	@echo "... _kortex_driver_generate_messages_check_deps_CreateProtectionZone"
@@ -13440,8 +13529,6 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_InterfaceModuleType"
 	@echo "... _kortex_driver_generate_messages_check_deps_ModelId"
 	@echo "... _kortex_driver_generate_messages_check_deps_ProductConfigurationEndEffectorType"
-	@echo "... _kortex_driver_generate_messages_check_deps_WristType"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetTorqueOffset"
 	@echo "... _kortex_driver_generate_messages_check_deps_BitRate"
 	@echo "... _kortex_driver_generate_messages_check_deps_ActuatorConfig_ServiceVersion"
 	@echo "... _kortex_driver_generate_messages_check_deps_SafetyConfigurationList"
@@ -13490,8 +13577,6 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_AdmittanceMode"
 	@echo "... _kortex_driver_generate_messages_check_deps_ComputeInverseKinematics"
 	@echo "... _kortex_driver_generate_messages_check_deps_CreateMap"
-	@echo "... _kortex_driver_generate_messages_check_deps_StatusFlags"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetConfiguredWifi"
 	@echo "... _kortex_driver_generate_messages_check_deps_TrajectoryErrorReport"
 	@echo "... _kortex_driver_generate_messages_check_deps_CreateMapping"
 	@echo "... _kortex_driver_generate_messages_check_deps_SetSafetyWarningThreshold"
@@ -13520,11 +13605,6 @@ help:
 	@echo "... _kortex_driver_generate_messages_check_deps_GetArmState"
 	@echo "... _kortex_driver_generate_messages_check_deps_FirmwareComponentVersion"
 	@echo "... _kortex_driver_generate_messages_check_deps_GetBridgeConfig"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetConnectedWifiInformation"
-	@echo "... kortex_driver_genlisp"
-	@echo "... _kortex_driver_generate_messages_check_deps_NavigationDirection"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetControllerConfiguration"
-	@echo "... _kortex_driver_generate_messages_check_deps_GetControllerState"
 	@echo "... src/generated/robot/actuatorconfig_proto_converter.o"
 	@echo "... src/generated/robot/actuatorconfig_proto_converter.i"
 	@echo "... src/generated/robot/actuatorconfig_proto_converter.s"
